@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="cozyBg" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="52%" stop-color="#EA8C24" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FEF3C7" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="waveCream" x1="256" y1="132" x2="256" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF8" />
+      <stop offset="100%" stop-color="#FEF3C7" />
+    </linearGradient>
+  </defs>
+
+  <!-- 暖琥珀色圆角底板 -->
+  <rect width="512" height="512" rx="118" fill="url(#cozyBg)" />
+  <rect width="512" height="512" rx="118" fill="url(#lampGlow)" />
+
+  <!-- 柔和客厅台灯光晕环 -->
+  <circle cx="256" cy="256" r="172" fill="#FFFBEB" fill-opacity="0.14" />
+  <circle cx="256" cy="256" r="134" fill="#FFFBEB" fill-opacity="0.12" />
+
+  <!-- 温和声波条（象征自然语音对话） -->
+  <rect x="136" y="220" width="32" height="72" rx="16" fill="url(#waveCream)" fill-opacity="0.88" />
+  <rect x="188" y="176" width="32" height="160" rx="16" fill="url(#waveCream)" fill-opacity="0.95" />
+  <rect x="240" y="136" width="32" height="240" rx="16" fill="url(#waveCream)" />
+  <rect x="292" y="176" width="32" height="160" rx="16" fill="url(#waveCream)" fill-opacity="0.95" />
+  <rect x="344" y="220" width="32" height="72" rx="16" fill="url(#waveCream)" fill-opacity="0.88" />
+</svg>
